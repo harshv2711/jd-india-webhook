@@ -1,0 +1,12 @@
+{
+  "name": "github-webhook-puller",
+  "version": "1.0.0",
+  "description": "GitHub webhook receiver that pulls a repository on master pushes.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
